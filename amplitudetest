@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <title>Amplitude Test</title>
-<script src="https://cdn.amplitude.com/script/7353aed8f5b0d69bcdcbbb17c6f43e3a.js"></script>
+<script src="https://cdn.amplitude.com/script/7353aed8f5b0d69bcdcbbb17c6f43e3a.js"></script><script>window.amplitude.add(window.sessionReplay.plugin({sampleRate: 1}));window.amplitude.init('7353aed8f5b0d69bcdcbbb17c6f43e3a', {"fetchRemoteConfig":true,"autocapture":true});</script>
 <script>
   window.amplitude.add(window.sessionReplay.plugin({sampleRate: 1}));
   window.amplitude.init('7353aed8f5b0d69bcdcbbb17c6f43e3a', {"fetchRemoteConfig":true,"autocapture":true});
