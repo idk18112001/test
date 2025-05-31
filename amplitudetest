@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Amplitude Test</title>
+<script src="https://cdn.amplitude.com/script/7353aed8f5b0d69bcdcbbb17c6f43e3a.js"></script>
+<script>
+  window.amplitude.add(window.sessionReplay.plugin({sampleRate: 1}));
+  window.amplitude.init('7353aed8f5b0d69bcdcbbb17c6f43e3a', {"fetchRemoteConfig":true,"autocapture":true});
+</script>
+</head>
+<body>
+<h1>Amplitude Tracking Test</h1>
+<p>This page is for Amplitude setup.</p>
+</body>
+</html>
